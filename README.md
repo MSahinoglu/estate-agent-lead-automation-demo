@@ -24,15 +24,13 @@ All three actions run from one trigger.
 ## Screenshots
 
 ### The Zapier Workflow
-![Zapier workflow](<img width="1676" height="796" alt="Zapier Workflow Estate Agent Demo" src="https://github.com/user-attachments/assets/3e09daa2-3a81-4714-b45e-a19c2d5c8758" />
-)
+<img width="1676" height="796" alt="Zapier Workflow Estate Agent Demo" src="https://github.com/user-attachments/assets/a8cf09d7-02d5-44f8-8798-b981abe67c25" />
 
 ### The Google Sheet Lead Log
-![Google Sheet Lead Log](<img width="1917" height="912" alt="Estate Agent Lead Log (Demo)" src="https://github.com/user-attachments/assets/c55b10ea-9784-4091-83c6-68e90a08cf8c" />
-)
+<img width="1917" height="912" alt="Estate Agent Lead Log (Demo)" src="https://github.com/user-attachments/assets/f80ed107-180c-45d0-835d-d1bdf20b527a" />
 
 ### Claude + Zapier MCP Setup
-![Claude MCP setup](<img width="1629" height="807" alt="Claude + Zapier MCP setup" src="https://github.com/user-attachments/assets/e1b1a69d-02e4-4cb9-8b57-60262602983d" />
+(<img width="1629" height="807" alt="Claude + Zapier MCP setup" src="https://github.com/user-attachments/assets/e1b1a69d-02e4-4cb9-8b57-60262602983d" />
 , <img width="1208" height="546" alt="Claude + Zapier MCP setup2" src="https://github.com/user-attachments/assets/e577cdec-74ab-49be-a427-4c83d025b12b" />, <img width="704" height="488" alt="Claude + Zapier MCP setup3" src="https://github.com/user-attachments/assets/ba62408e-f6b0-4c35-84c0-49ed1630cf0d" />, <img width="659" height="750" alt="Claude + Zapier MCP setup4" src="https://github.com/user-attachments/assets/2fb89a17-8acf-4df5-ab65-3efc9dc70a39" />, <img width="642" height="518" alt="Claude + Zapier MCP setup5" src="https://github.com/user-attachments/assets/290555b7-9ca7-4ac4-a145-1290ad0c6f60" />)
 
 ## Testing
