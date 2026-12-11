@@ -3,7 +3,7 @@ An end-to-end lead-handling automation built with Zapier and Claude (via Zapier'
 
 ## The Problem
 
-Estate agents receive enquiries from multiple sources and need to manually log each lead, reply to the enquirer, and notify the relevant agent. This is repetitive and error-prone. This demo shows how a single trigger can automate the whole follow-up process.
+Estate agents receive enquiries from multiple sources and need to manually log each lead, reply to the enquirer, and notify the relevant agent. This is repetitive and error prone. This demo shows how a single trigger can automate the whole follow up process.
 
 ## How It Works
 
